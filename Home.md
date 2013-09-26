@@ -1,1 +1,1 @@
-Welcome to the minecraft-server-dashboard wiki!
+[Documentation, User Guide, etc. are currently all located here](http://navhaxs.tk/minecraft-dashboard/)
