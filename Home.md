@@ -13,5 +13,8 @@
 * remote (thru JSONAPI)
 * update notifs
 
+### Somewhere over the rainbow
+* rewrite in C#
+
 ### Implemented feature requests
 * download post 1.7 MC servers (thru JSONAPI)
