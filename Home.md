@@ -27,21 +27,21 @@ Every project has a bunch of crazy ideas that you just *wished* were implemented
 ** bukget api (thru JSONAPI)
 
 ## Implemented user feature requests
-✔ Accommodate for the new json format for storing player lists; maintain legacy support (whitelist.txt etc)
+✔ Accommodate for the new json format that Minecraft servers use for storing player lists; continue maintaining legacy support for the older style whitelist.txt etc. files.
 
-✔ download post 1.7 MC servers (uses JSONAPI to get download string)
+✔ Download post 1.7 vanilla Minecraft server versions. Uses JSON to get the download urls direct from Mojang.
 
-✔ (simple) task scheduler function
+✔ (Simple) task scheduler function to automate server commands and backups.
 
-✔ Mojang want eula.txt filled in - popup in ui
+✔ Mojang want eula.txt filled in - popup a helpful message to the user.
 
 ### Squashed bugs and misc new features
-✔ Don't crash if whitelist.txt has not been created yet
+✔ Don't crash if whitelist.txt has not been created yet.
 
-✔ Store task scheduler settings in local jsn file (http://stackoverflow.com/questions/8688724/how-to-store-a-list-of-objects-in-application-settings) for making multiple instances possible later on
+✔ Store task scheduler settings in local jsn file (http://stackoverflow.com/questions/8688724/how-to-store-a-list-of-objects-in-application-settings) for making multiple instances possible later on.
 
-✔ Easy copy WAN IP to clipboard
+✔ Easily copy WAN IP to clipboard.
 
-✔ Handling the unfortunate events of the Bukkit DCMA - HTTP Error 451 in the downloader screens
+✔ Handling the unfortunate events of the Bukkit DCMA: HTTP Error 451 in the downloader screens
 
 ✔ Added registry search string for JRE 1.8
